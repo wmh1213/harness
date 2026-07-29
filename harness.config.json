@@ -1,0 +1,81 @@
+{
+  "schema_version": 1,
+  "project": {
+    "name": "harness-toolkit",
+    "description": "Project-agnostic AI development workflow toolkit",
+    "key_prefix": "harness",
+    "tech_stack": [
+      "Bash",
+      "Python 3"
+    ]
+  },
+  "paths": {
+    "hooks": "hooks/hooks.conf",
+    "design": "docs/design",
+    "specs": [
+      "README.md",
+      "workflows"
+    ],
+    "source_roots": [
+      "bin",
+      "lib",
+      "tools",
+      "workflows"
+    ],
+    "test_roots": [
+      "tests"
+    ],
+    "test_plans": "test-plans",
+    "test_reports": "test-reports",
+    "knowledge": "knowledge"
+  },
+  "commands": {
+    "compile": "bash -n bin/harness lib/config.sh workflows/state-engine.sh",
+    "test_compile": "",
+    "test": "bash tests/run.sh",
+    "build": "./check.sh"
+  },
+  "skills": {
+    "coding_standard": "",
+    "unit_test": "",
+    "sql_linter": "",
+    "git_workflow": "",
+    "service_naming": ""
+  },
+  "checks": {
+    "api_path_regex": "",
+    "min_design_sources": 2
+  },
+  "architecture": {
+    "domain_roots": [],
+    "forbidden_imports": []
+  },
+  "roles": {
+    "PM": [],
+    "ARCHITECT": [
+      "docs/design/",
+      "bin/",
+      "lib/",
+      "workflows/"
+    ],
+    "DEVELOPER": [
+      "bin/",
+      "lib/",
+      "tools/",
+      "workflows/",
+      "hooks/"
+    ],
+    "TEST_DESIGNER": [
+      "test-plans/",
+      "runtime/context/"
+    ],
+    "TEST_EXECUTOR": [
+      "tests/",
+      "runtime/context/"
+    ],
+    "TEST_VALIDATOR": [
+      "test-reports/",
+      "runtime/context/"
+    ]
+  }
+}

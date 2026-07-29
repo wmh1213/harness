@@ -1,0 +1,68 @@
+{
+  "schema_version": 1,
+  "project": {
+    "name": "my-project",
+    "description": "",
+    "key_prefix": "my-project",
+    "tech_stack": []
+  },
+  "paths": {
+    "hooks": "harness/hooks/hooks.conf",
+    "design": "docs/design",
+    "specs": [
+      "docs"
+    ],
+    "source_roots": [
+      "src/main"
+    ],
+    "test_roots": [
+      "src/test"
+    ],
+    "test_plans": "harness/test-plans",
+    "test_reports": "harness/test-reports",
+    "knowledge": "harness/knowledge"
+  },
+  "commands": {
+    "compile": "",
+    "test_compile": "",
+    "test": "",
+    "build": ""
+  },
+  "skills": {
+    "coding_standard": "",
+    "unit_test": "",
+    "sql_linter": "",
+    "git_workflow": "",
+    "service_naming": ""
+  },
+  "checks": {
+    "api_path_regex": "",
+    "min_design_sources": 2
+  },
+  "architecture": {
+    "domain_roots": [],
+    "forbidden_imports": []
+  },
+  "roles": {
+    "PM": [],
+    "ARCHITECT": [
+      "docs/design/",
+      "src/main/"
+    ],
+    "DEVELOPER": [
+      "src/main/"
+    ],
+    "TEST_DESIGNER": [
+      "harness/test-plans/",
+      "harness/runtime/context/"
+    ],
+    "TEST_EXECUTOR": [
+      "src/test/",
+      "harness/runtime/context/"
+    ],
+    "TEST_VALIDATOR": [
+      "harness/test-reports/",
+      "harness/runtime/context/"
+    ]
+  }
+}
